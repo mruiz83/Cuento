@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Carretanagua</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/carreta.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carretanagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Carretanagua</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/carreta.png" alt="Ilustración de carreta">
+                <img src="images/carreta3.png" alt="Ilustración de carreta3">
+                <img src="images/carreta2.png" alt="Ilustración de carreta2">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">La gente se siente sobrecogida de terror cuando oye pasar la Carretanagua, que sale como a la una de la mañana, en las noches oscuras y tenebrosas.
+
+            La Carretanagua al caminar hace un gran ruidaje; pareciera que rueda sobre un empedrado y que va recibiendo golpes y sacudidas violentas a cada paso. También pareciera que las ruedas tuvieran chateaduras. La verdad es que es grande el estruendo que hace al pasar por las calles silenciosas a altas horas de la noche.
+            
+            Los que han tenido suficiente valor de asomarse por alguna ventana y verla pasar, han dicho que es una carreta desvencijada y floja, más grande que las corrientes, cubierta de una sábana blanca a manera de tolda. Va conducida por una Muerte Quirina, envuelta en un sudario blanco o negro, con su guadaña sobre el hombro izquierdo.</p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>La Carretanagua</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/carreta3.png" alt="Ilustración de carreta3">
+                <img src="images/carreta4.png" alt="Ilustración de carreta4">
+                <img src="images/vela.png" alt="Ilustración de vela">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Va tirada por dos bueyes encanijados y flacos, con las costillas casi de fuera; uno color negro y el otro overo.
+            No da vueltas en las esquinas. Pues si al llegar a una tiene que doblar, desaparece; y luego se la oye caminando sobre la otra calle.
+            
+            No saben los indios de Monimbó a ciencia cierta qué objetivo tengan las andanzas de la carretanagua. Creen algunos que pasa anunciando la próxima muerte de alguien, pues ya se ha visto que al siguiente día de haber pasado, una persona enferma de pronto, se pone «mala» y muere; ¡ésa!, dice la gente que se la llevó la Carretanagua, —por el hecho de que habiendo estado sana, enfermó y murió por el pase de la mortífera carreta.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <div id="scene3" class="scene">
+        <h2>La Carretanagua</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/sola.png" alt="Ilustración de sola">
+                <img src="images/miedo.png" alt="Ilustración de miedo">
+                <img src="images/carreta3.png" alt="Ilustración de carreta3">
+                <img src="images/vela.png" alt="Ilustración de vela">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">No son pocos los indios que aseguran que la Carretanagua no va tirada por bueyes, ni por ningún otro animal. Dicen que camina sola, es decir, por su propia virtud. Pero sea como fuere, la verdad, es que su paso es temido por la gente del Barrio Monimbó; porque les crea un ambiente de incertidumbre y desasosiego; y los hace interrogarse a sí mismos:
+
+            «¿Pasará hoy por mí?, ¿Estaré yo en la raya?»</p>
+            <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

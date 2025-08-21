@@ -1,0 +1,293 @@
+body {
+    background-color: #333333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+#background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#background-audio {
+    display: none; /* Oculta el reproductor de audio */
+}
+
+/* Menú desplegable y botón home */
+.menu-container {
+    position: fixed;
+    top: 10px;
+    left: 10px; /* Mueve el contenedor a la derecha */
+    right: auto; /* Elimina la posición izquierda */
+    display: flex;
+    flex-direction: column; /* Apila verticalmente */
+    gap: 10px;
+    z-index: 100;
+}
+
+#menu-toggle {
+    background: rgba(46, 204, 113, 0.8);
+    border: 2px solid #27ae60;
+    color: white;
+    padding: 8px 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Espacio entre ícono y texto */
+}
+
+#menu-toggle:hover {
+    background: rgba(46, 204, 113, 1);
+    border-color: #f1c40f;
+    transform: scale(1.1);
+}
+
+.menu-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0; /* Alinea el menú a la derecha */
+    left: auto;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    min-width: 150px;
+}
+
+.menu-dropdown a {
+    display: block;
+    color: #ffcc00;
+    text-decoration: none;
+    padding: 8px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.menu-dropdown a:hover {
+    background: rgba(46, 204, 113, 0.8);
+    color: white;
+}
+
+#home-button {
+    background: rgba(255, 204, 0, 0.8);
+    border: 2px solid #f1c40f;
+    color: white;
+    padding: 8px 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#home-button:hover {
+    background: rgba(255, 204, 0, 1);
+    border-color: #27ae60;
+    transform: scale(1.1);
+}
+
+#voiceSelect {
+    background: rgba(155, 89, 182, 0.8);
+    border: 2px solid #9b59b6;
+    color: white;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    max-width: 200px;
+}
+
+/* Botones de navegación */
+.nav-buttons {
+    position: fixed;
+    top: 150px; /* Coloca debajo de .menu-container */
+    right: 10px;
+    display: flex;
+    flex-direction: column; /* Apila verticalmente */
+    gap: 10px;
+    z-index: 10;
+}
+
+#prevButton, #nextButton {
+    background: rgba(46, 204, 113, 0.8);
+    border: 2px solid #27ae60;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 10px;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: none;
+}
+
+#prevButton:hover, #nextButton:hover {
+    background: rgba(46, 204, 113, 1);
+    border-color: #f1c40f;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.8);
+}
+
+/* Media query para pantallas pequeñas (menor a 768px) */
+@media (max-width: 768px) {
+    .menu-container {
+        flex-direction: row; /* Cambia a horizontal */
+        gap: 5px;
+        top: 5px;
+        right: 5px;
+        left: auto;
+    }
+
+    .nav-buttons {
+        top: 80px; /* Ajusta para no superponerse con .menu-container */
+        right: 5px;
+        flex-direction: row; /* Horizontal en móviles */
+        gap: 5px;
+    }
+
+    #menu-toggle, #home-button, #prevButton, #nextButton {
+        padding: 6px;
+        min-width: 0;
+    }
+
+    .menu-text {
+        display: none; /* Oculta el texto en pantallas pequeñas */
+    }
+
+    #voiceSelect {
+        padding: 6px;
+        font-size: 12px;
+        max-width: 40px;
+        text-indent: -9999px;
+        background: rgba(155, 89, 182, 0.8) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>') no-repeat center;
+        background-size: 16px;
+    }
+
+    .menu-dropdown {
+        top: 100%;
+        right: 0;
+        left: auto;
+        min-width: 120px;
+    }
+}
+
+.scene {
+    display: none;
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto 20px;
+    padding: 20px;
+    background: transparent;
+    border-radius: 10px;
+    box-shadow: none;
+    filter: none;
+    position: relative;
+}
+
+.scene.active {
+    display: block;
+}
+
+.carousel {
+    position: relative;
+    max-width: 400px;
+    margin: 10px auto;
+    overflow: hidden;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-images img {
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.carousel-prev, .carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(226, 223, 27, 0.8);
+    color: white;
+    border: 2px solid #27ae60;
+    padding: 15px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    filter: none;
+    z-index: 10;
+}
+
+.carousel-prev:hover, .carousel-next:hover {
+    background-color: rgba(46, 204, 113, 1);
+    transform: translateY(-50%) scale(1.2);
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.8);
+}
+
+.carousel-prev {
+    left: 5px;
+}
+
+.carousel-next {
+    right: 5px;
+}
+
+.scene p {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.scene h2 {
+    color: #ecd60d;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.speakButton {
+    margin-top: 10px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.speakButton:hover {
+    background-color: #545ee7;
+}

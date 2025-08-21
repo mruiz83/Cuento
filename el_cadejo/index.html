@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Cadejo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/caminando.mov" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carreta Nagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>El Cadejo</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/ebrio.png" alt="Ilustración de ebrio">
+                <img src="images/blanco.png" alt="Ilustración de blanco">
+                <img src="images/seguir1.png" alt="Ilustración de seguir1">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">A altas horas de la noche, cuado los hombres van de regreso a sus viviendas, despues de visitar a sus mujeres, un perro grande y fuerte, de color blanco, sigue a aquellos a poca distancia, custodiándolos, hasta dejarlos en sus casas.
+
+            Este perrote es el Cadejo, el amigo del hombre trasnochador; quien se siente protegido cuando se da cuenta que es acompañado por dicho animal. Todos los peligros desaparecen, el perro blanco lucha y vence siempre defendiendo al hombre.</p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>El Cadejo</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/negro.png" alt="Ilustración de negro">
+                <img src="images/siguiendo.png" alt="Ilustración de siguiendo">
+                <img src="images/ataque1.png" alt="Ilustración de ataque1">
+                <img src="images/ataque4.png" alt="Ilustración de ataque4">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Hay otro perro que deambula por las noches. Es grande y negro, con un collar blanco en la propia piel. Este es el Cadejo Malo. Es enemigo del trasnochador.
+
+            Apenas encuentra a este en su camino, se le abalanza, lo derriba, lo golpea, y lo deja maltrecho y sin sentido; pero no lo muerde. El tunante, así agredido queda como insulso y dundo, tartamudo y se muere pronto. De este dicen que “lo jugó el Cadejo”.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <div id="scene3" class="scene">
+        <h2>El Cadejo</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/ataque4.png" alt="Ilustración de ataque4">
+                <img src="images/piedras.png" alt="Ilustración de piedras">
+                <img src="images/encuentro.png" alt="Ilustración de encuentro">
+                <img src="images/ataque2.png" alt="Ilustración de ataque2">
+                <img src="images/ataque3.png" alt="Ilustración de ataque3">
+                <img src="images/seguir1.png" alt="Ilustración de seguir1">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">También el Cadejo Bueno procede así con los tunantes si estos no quieren dejarse acompañar; y le gritan, lo corren y le tiran piedras. Si el Cadejo Blanco va acompañando a un hombre y encuentra al Cadejo Negro, se traba entre ambos una sangrienta y encarnizada lucha, hasta que cae vencido el Cadejo Negro.
+
+            Los ojos de los Cadejos brillan muchísimo. “Parecen candelas”, según el decir de los indios de Monimbó. El Cadejo no se cansa de caminar, camina toda la noche hasta el amanecer; momento en que desaparece.</p>
+            <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Taconuda</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="../la_taconuda/videos/bosque.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carreta Nagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Taconuda</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/taconuda2.png" alt="Ilustración de taconuda2">
+                <img src="images/taconuda3.png" alt="Ilustración de taconuda3">
+                <img src="images/aspecto.png" alt="Ilustración de aspecto">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">La Taconuda, es una mujer que mide unos 7 pies de estatura, es joven, tiene el pelo largo y le llega hasta la pantorrilla, es delgada, tiene zapatos de tacón altos y curvos, es de cara seca, de ojos hondos y labios pronunciados, pintados y risueños, usa una chalina negra que cubre sus bustos respingados, lleva puesto un vestido blanco con un fajín de plata y hebilla cuadrada grande y un cintillo dorado en el pelo.
+
+            Esta linda joven era hija de un cacique que era dueño de todas las haciendas desde la línea, hasta llegar a Masaya; su padre le heredó todas sus riquezas por ser la única hija, es de apellido Sánchez.</p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>La Taconuda / Sus víctimas</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/encuentro.png" alt="Ilustración de encuentro">
+                <img src="images/encuentro2.png" alt="Ilustración de encuentro2">
+                <img src="images/correr.png" alt="Ilustración de correr">
+                <img src="images/abandonado.png" alt="Ilustración de abandonado">
+                <img src="images/aspecto.png" alt="Ilustración de aspecto">
+                
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Dicen que sale en los cafetales, en las cuchillas cerca de las haciendas que llevan por nombre Corinto y Las Mercedes. El encanto de ella es agarrar a los hombres y ponerlos locos, le sale a los capataces y los lleva a las curvas de los caminos, dejándolos adormecidos y desnudos hasta que sus familiares los encontraban.
+
+            Cuando la taconuda pasaba, dejaba un gran aroma de perfume y por eso la identificaban pero no a todo hombre se llevaba. Dicen los que la han visto que le gusta que la llamen taconuda.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

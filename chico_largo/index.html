@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chico Largo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/vacas.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+    <audio id="background-audio" autoplay loop>
+        <source src="audios/ambiente.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>    
+   
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carretanagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración"></select>
+    </div>
+
+    <!-- Escena 1 -->
+    <div id="scene1" class="scene active">
+        <h2>La Leyendad de Chico Largo</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de Chico">
+                    <source src="videos/chico3.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de lo Chico1">
+                    <source src="videos/chico1.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de chaman1">
+                    <source src="videos/chaman1.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">La leyenda de Chico Largo:
+            "...Dice la tradición, que durante el período colonial vivió en aquella zona Francisco Rodríguez, más conocido como Chico Largo,
+            un joven alto, flaco, fuerte, de ojos negros, cabellos lacios, nariz afilada y labios finos.
+            Chico gustaba de pasear a caballo por la noche, y jamás se le conoció relación con mujer alguna, lo que acrecentaba el misterio en torno a su figura.
+            Chico Largo era un chamán muy poderoso, descendiente de los brujos indígenas más sabios, que tuvieron que irse de Rivas, al llegar los colonizadores españoles, encabezados por Gil González Dávila, y cuyos descendientes viven aún en la isla.
+            Al parecer, Chico Largo poseía increíbles poderes sobrenaturales; y a él acudían, tanto nativos como colonos en busca de sus favores mágicos.</p>
+        <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <!-- Escena 2 -->
+    <div id="scene2" class="scene">
+        <h2>El Pueblo Embrujado</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de chico4">
+                    <source src="videos/chico4.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del chaman1">
+                    <source src="videos/chaman1.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del pueblo">
+                    <source src="videos/pueblo.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Cuando alguien hacía un pacto con Chico Largo para obtener cualquier deseo, el brujo utilizaba sus artes para lograr lo solicitado; pero si una vez obtenido el favor no respetaban dicho pacto, este los conducía a un extraño lugar, una especie de ciudad subterránea situada en torno a la Laguna Verde y conocida por los lugareños como El Encanto.
+            Lo verdaderamente insólito es que algunos cazadores que se han perdido en la zona mientras perseguían a alguna presa entre los bosques de la Laguna Verde, aseguran haber llegado a ese sitio.</p>
+        <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <!-- Escena 3 -->
+    <div id="scene3" class="scene">
+        <h2>Las víctimas de Chico Largo</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de las vacas">
+                    <source src="videos/vacas.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del chaman2">
+                    <source src="videos/chaman2.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">Según la leyenda, en aquella ciudad, los traidores al pacto, eran convertidos en animales y esclavizados. Lo curioso es que la leyenda de los hombres transformados en animales se mantiene hasta nuestros días, y algunos carniceros de Ometepe juran haber descubierto en algunos novillos y vacas sacrificadas, dientes de oro.
+            Lo más curioso de esta historia es que aún en la actualidad se producen extraños fenómenos o encuentros con misteriosas entidades en la isla, interpretados por los nativos como obra de Chico Largo."</p>
+        <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+    <!-- Navegación entre escenas -->
+    <div class="nav-buttons">
+        <button id="prevButton">⬅</button>
+        <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

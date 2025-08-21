@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Mocuana</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="../videos/bosque.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+    <audio id="background-audio" autoplay loop>
+        <source src="audios/ambiente.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>    
+   
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carretanagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración"></select>
+    </div>
+
+    <!-- Escena 1 -->
+    <div id="scene1" class="scene active">
+        <h2>La Mocuana / Llegada de los españoles</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video del cacique">
+                    <source src="videos/cacique.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de los españoles">
+                    <source src="videos/españoles.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del tesoro">
+                    <source src="videos/tesoros.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de los expulsados">
+                    <source src="videos/expulsados.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">La leyenda de La Mocuana:
+            Hace muchos años, en los primeros días de la Colonia, la noticia de los yacimientos de oro que según Tama había en los dominios del Cacique de la tercera Villa de Sébaco, llevó allí a muchos de lo conquistadores españoles.
+            Estos fueron muy bien recibidos por el Cacique, quien les entregó tamarindos de oro para que se los enviasen al Rey de España.
+            Después del obsequio el Cacique rogó a los extranjeros que se alejasen y no volviesen, pero estos aparentaron hacerlo, pero al poco tiempo regresaron y esta vez con deliberadas intenciones de sojuzgar al Cacique. Al darse cuenta el cacique escondió sus tesoros pero solo su hija conocía el secreto del escondite; y así, los españoles fueron burlados.</p>
+        <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <!-- Escena 2 -->
+    <div id="scene2" class="scene">
+        <h2>La mocuana / Jóvenes enamorados</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de los españoles">
+                    <source src="videos/españoles.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de la hija del cacique">
+                    <source src="videos/hija.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de la pareja">
+                    <source src="videos/pareja.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Pasó el tiempo; y habiendo llegado uno de los hijos de los viejos españoles, los que habían sido vencidos; y este vió a la hija del Cacique con buenos ojos, enamorándose perdidamente de ella.
+            La muchacha correspondió el amor del español; y como ella bien lo sabía, su padre se opondría rotundamente al matrimonio; así que huyó con el español.</p>
+        <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <!-- Escena 3 -->
+    <div id="scene3" class="scene">
+        <h2>La Mocuana / La traición</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de la pareja">
+                    <source src="videos/pareja.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del tesoro">
+                    <source src="videos/tesoros.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video del abandono">
+                    <source src="videos/abandono.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de la cueva">
+                    <source src="videos/cueva.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">Ella siendo muy generosa, le dio a su amante europeo las riquezas que poseía; y éste, satisfecho con los tesoros; y no esperando nada más de la pobre muchacha, la encerró en la cueva de un cerro y tapó su salida;
+            pero ella, conocedora del lugar, logró escapar por otra salida.</p>
+        <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+    <!-- Escena 4 -->
+    <div id="scene4" class="scene">
+        <h2>La Mocuana / La locura</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <video class="video-galeria" muted aria-label="Video de la mujer2">
+                    <source src="videos/mujer2.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video class="video-galeria" muted aria-label="Video de la mujer desorientada">
+                    <source src="videos/mujer desorientada.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text4">La actitud de su amante le causó la pérdida del juicio; y se convirtió en la bruja de La Mocuana.
+            Desde ese entonces, se aparece en los caminos e invita a los transeúntes a seguirla hasta la cueva.
+            La gente dice que nunca le han podido ver el rostro; solamente su larga y cimbreante figura y su preciosa cabellera.</p>
+        <button class="speakButton" data-text="text4">Escuchar</button>
+    </div>
+
+    <!-- Navegación entre escenas -->
+    <div class="nav-buttons">
+        <button id="prevButton">⬅</button>
+        <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

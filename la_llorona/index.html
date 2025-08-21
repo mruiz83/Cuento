@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Llorona</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="../la_llorona/videos/rio2.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carreta Nagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Llorona</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/madre.png" alt="Ilustración de madre">
+                <img src="images/lavando.png" alt="Ilustración de lavando">
+                <img src="images/tortillas.png" alt="Ilustración de tortillas">
+                <img src="images/hablar.png" alt="Ilustración de hablar">
+                <img src="images/encuentro.png" alt="Ilustración de encuentro">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">...En aquellos tiempos de antigua, había una mujer que tenía una hija de unos 15 años. Ella ayudaba a lavar la ropita de sus nueve hermanitos menores y acarreaba el agua para la casa.
+            La mamá no se cansaba de repetirle, cada vez que la veía silenciosa moler el maíz o palmar la masa para hacer las tortillas, cuando el chisporreteo de la leña tronaba debajo del comal de barro:
+            -Hija, nunca se mezcla la sangre de los esclavos con la sangre de los verdugos. Ella le decía verdugos a los blancos, porque la mujer era india.
+            Su hija, en la tarde salía a lavar al río; y un día de tantos, se arrimó un blanco que se detuvo a beber en un pocito y le dijo adiós al pasar.
+            Los blancos nunca le hablaban a los indios, solo para mandarlos a trabajar, pero la cosa es que ella se encantó del blanco, pero los blancos se aprovechaban siempre de las mujeres.
+        </p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>La Llorona</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/lavando.png" alt="Ilustración de lavando">
+                <img src="images/encuentro.png" alt="Ilustración de encuentro">
+                <img src="images/embarazada.png" alt="Ilustración de embarazada">
+                <img src="images/barco.png" alt="Ilustración de barco">
+                <img src="images/desmayo.png" alt="Ilustración de desmayo">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Entonces bajo un gran palencón de ceibo que sirve para lavar ropa, ahí por el río, se veían todos los días y ella se metió con él.
+            - Mañana, blanco, nos vemos a esta misma hora, -le decía siempre.
+            Claro, el blanco llegaba y la indita salió pipona, pero la familia no sabía que se había entregado al blanco. Dicen que ella se iba a ver bajo el guanacaste, para que las lavanderas no la vieran y no fueran a acusar con la mamá.
+            Allá al tiempo, ya ella estaba por dar a luz, entonces entró un barco a la isla, aquí en Moyogalpa. Ya se iba el blanco, se iba para su tierra y entonces como ella estaba por criar, ella le lloraba para que se la llevara. Pero ¡dónde se la iba a llevar! La indita lloraba y lloraba, inconsolable, a moco tendido. Él se embarcó y a ella le dio un ataque y cayó privada.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <div id="scene3" class="scene">
+        <h2>La Llorona</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/niño.png" alt="Ilustración de niño">
+                <img src="images/correr.png" alt="Ilustración de correr">
+                <img src="images/llorar1.png" alt="Ilustración de llorar1">                
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">Cuando ella se despertó al día siguiente, estaba un niño a su lado y en lugar de querer aquel muchachito, lo agarró con rabia y le decía:
+            -Mi madre me dijo que la sangre de los verdugos no debe mezclarse con la de los esclavos.
+            Entonces se fue al río y tiró al muchachito y ¡poofffffffff; cayó al agua. Al instante se oyó una voz que decía:
+            ¡Ay madre!... ¡ay madre!... ¡ay madre!...
+            La muchacha al oír esa voz se arrepintió de lo que había hecho; y se metió al agua queriendo agarrar al muchachito, pero entre más se metía siguiéndolo, más lo arrastraba la corriente y se lo llevaba lejos, oyéndose siempre el mismo llanto: ¡Ay madre!... ¡ay madre!... ¡ay madre!</p>
+            <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+    <div id="scene4" class="scene">
+        <h2>La Llorona</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/lloro2.png" alt="Ilustración de lloro2">
+                <img src="images/Llorona1.png" alt="Ilustración de llorar1">
+                <img src="images/Llorona2.png" alt="Ilustración de Llorona2">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text4">Cuando ya no pudo más se salió del río, ya que el chavalito se había ido; pero el llanto del niño que a veces se oía lejos, otras veces aparecía cerquita: -¡Ay madre!... ¡ay madre!... ¡ay madre!...-
+            La muchacha afligida y trastornada con la voz del niño, enloqueció.
+            Así anduvo dando gritos por todos lados; y por eso le encajaron La Llorona.
+            Ahora las madres para contentar a los muchachitos que lloran por pura malacrianza, les dicen:
+            -Ahí viene la llorona,...
+            La mujer enloquecida se murió; y su espíritu quedó errante, por eso se le oyen los alaridos por las noches.
+            -“Por ahí anda La Llorona; y hasta la vez se le oye por todo el río.”</p>
+            <button class="speakButton" data-text="text4">Escuchar</button>
+    </div>
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenta Cuentos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/Parque.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+    <audio id="background-audio" autoplay loop>
+        <source src="audios/ambiente.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    
+    <header>
+        <div id="titulo-contenedor">
+            <h1>MITOS Y CUENTOS NICARAGÜENSES</h1>
+            <p id="mensaje-invitacion">Escoge cualquiera de estos cuentos para descubrir sus misterios</p>
+        </div>
+    </header>
+    
+    <main>
+        <section id="narrador-container">
+            <div id="narrador">
+                <video id="narrador-img" autoplay muted loop onclick="saludar()">
+                <source src="videos/Señor2.mp4" type="video/mp4">
+                </video>
+                <p id="mensaje-bienvenida"></p>
+                <audio id="audio-bienvenida" src="audios/Bienvenida.mp3"></audio>
+                <button id="play-bienvenida" onclick="saludar()">🎙 Bienvenida</button>    
+            </div>
+        </section>
+
+        <section id="carrusel-container">
+            <button id="prevBtn" aria-label="Cuento anterior">⬅</button>
+            <div id="carrusel">
+                <div class="carrusel-inner">
+                    <div class="cuento">
+                        <a href="la_mocuana/index.html">
+                            <img src="la_mocuana/images/mocuana1.png" alt="Ilustración de La Mocuana">
+                            <p>La Mocuana</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="chico_largo/index.html">
+                            <img src="chico_largo/images/chico.png" alt="Ilustración de Chico Largo">
+                            <p>Chico Largo</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_cegua/index.html">
+                            <img src="la_cegua/images/cegua1.png" alt="Ilustración de La Cegua">
+                            <p>La Cegua</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_llorona/index.html">
+                            <img src="la_llorona/images/Llorona2.png" alt="Ilustración de La Llorona">
+                            <p>La Llorona</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_taconuda/index.html">
+                            <img src="la_taconuda/images/taconuda2.png" alt="Ilustración de La Taconuda">
+                            <p>La Taconuda</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_negra_camila/index.html">
+                            <img src="la_negra_camila/images/señora2.png" alt="Ilustración de La Negra Camila">
+                            <p>La Negra Camila</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="el_cadejo/index.html">
+                            <img src="el_cadejo/images/cadejos.png" alt="Ilustración de El Cadejo">
+                            <p>El Cadejo</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_carreta/index.html">
+                            <img src="la_carreta/images/carreta3.png" alt="Ilustración de La Carretanagua">
+                            <p>La Carretanagua</p>
+                        </a>
+                    </div>
+                    <div class="cuento">
+                        <a href="la_novia/index.html">
+                            <img src="la_novia/images/novia.png" alt="Ilustración de La Novia de Tola">
+                            <p>La Novia de Tola</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button id="nextBtn" aria-label="Cuento siguiente">➡</button>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer-contenedor">
+            <img src="images/uncsmlogo.png" alt="Logo de UNCSM" id="footer-logo">
+            <div id="footer-contenedor"></div>
+            <p>Creado por Grupo IS321 | Ingeniería en Sistemas - 2025 | UNCSM</p>
+            <p>Mitos y Leyendas Nicaragüenses</p>
+            <p>PROYECTO FINAL 14/06/2025</p>
+            <p>Domingo Medina--Miguel Ruiz--Debora Acevedo--Denis López--Carla Avendaño--Esther Zamora</p>
+            <p>Diseño de Aplicaciones Multimedia</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333333; /* Color de respaldo */
+    text-align: center;
+    margin: auto;
+    padding: 0;
+    min-height: 100vh;
+    position: relative; /* Para que el video se posicione respecto al body */
+    overflow-x: hidden; /* Evita desplazamiento horizontal */
+}
+
+#background-audio {
+    display: none; /* Oculta el reproductor de audio */
+}
+
+#background-video {
+    position: fixed; /* Fijo detrás de todo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cubre toda la pantalla como background-size: cover */
+    z-index: -1; /* Detrás de todo el contenido */
+}
+
+header {
+    padding: 0;
+    position: relative; /* Para que esté encima del video */
+}
+
+#titulo-contenedor {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.7); /* Aumenté opacidad para visibilidad */
+    padding: 0;
+    border-radius: 15px;
+    filter: none; /* Evita que el contenedor se invierta */
+}
+
+header h1 {
+    color: #ffcc00;
+    font-size: 2em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+#mensaje-invitacion {
+    color: white;
+    font-size: 1em;
+    margin-top: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Narrador */
+#narrador-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px; /* Aumentado de 20px a 30px para más separación */
+}
+
+#narrador {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px; /* Aumentado de 20px a 30px */
+    border-radius: 15px;
+    width: 100%;
+    max-width: 300px; /* Aumentado de 450px a 600px */
+    filter: none; /* Evita que se invierta */
+}
+
+#narrador-img {
+    width: 80%;
+    max-width: 550px; /* Aumentado de 400px a 500px */
+    height: auto;
+    object-fit: cover; /* Asegura que el video se ajuste al contenedor */
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+#narrador-img:hover {
+    transform: scale(1.0);
+}
+
+#mensaje-bienvenida {
+    color: white;
+    font-size: 1.4em; /* Aumentado de 1.2em a 1.4em */
+    margin-top: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+#play-bienvenida {
+    margin-top: 10px;
+    padding: 12px 20px; /* Aumentado de 10px 15px a 12px 20px */
+    font-size: 18px; /* Aumentado de 16px a 18px */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#play-bienvenida:hover {
+    background-color: #545ee7;
+}
+
+/* Carrusel */
+#carrusel-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+    filter: none; /* Evita que se invierta */
+}
+
+#carrusel {
+    position: relative;
+    width: 800%;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.carrusel-inner {
+    display: flex;
+    gap: 15px;
+    transition: transform 0.5s ease;
+    width: max-content;
+    max-width: 800px; /* Limita el contenido interno a 10 cuentos */
+}
+
+.cuento {
+    background: rgb(243, 208, 52);
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    width: 150px;
+    flex-shrink: 0;
+}
+
+.cuento:hover {
+    transform: scale(1.1);
+}
+
+.cuento img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+}
+
+.cuento p {
+    margin: 5px 0;
+    font-size: 1em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cuento a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Botones mejorados */
+#prevBtn, #nextBtn {
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+#prevBtn {
+    left: -50px;
+}
+
+#nextBtn {
+    right: -50px;
+}
+
+#prevBtn:hover, #nextBtn:hover {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: #ffcc00;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Footer */
+footer {
+    position: relative; /* Para que esté encima del video */
+    margin-top: 20px;
+    padding: 20px 0;
+    background: rgba(0, 0, 0, 0.7); /* Fondo oscuro semitransparente */
+    border-top: 2px solid #ffcc00; /* Borde amarillo para coherencia */
+    display: flex; /* Para alinear logo y contenedor */
+    align-items: center;
+    justify-content: space-between; /* Logo a la izquierda, texto centrado */
+}
+
+#footer-logo {
+    width: 300px; /* Tamaño de la imagen */
+    height: auto;
+    border-radius: 5px; /* Bordes redondeados */
+    margin-left: 20px; /* Margen izquierdo para el borde del footer */
+    filter: grayscale(100%) brightness(200%); /* Hace que la imagen se vea blanca */
+}
+
+#footer-contenedor {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    color: #ffcc00; /* Cambiado a amarillo claro */
+    font-size: 0.9em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    text-align: center; /* Centra el texto */
+}
+
+#footer-contenedor p {
+    margin: 0;
+}
+
+/* Responsividad */
+@media screen and (max-width: 600px) {
+    #narrador-img {
+        width: 80%;
+        max-width: 400px; /* Aumentado de 300px a 400px */
+    }
+
+    #mensaje-bienvenida {
+        font-size: 1.2em; /* Ajustado para pantallas pequeñas */
+    }
+
+    #play-bienvenida {
+        padding: 10px 15px; /* Reducido para pantallas pequeñas */
+        font-size: 16px; /* Ajustado para pantallas pequeñas */
+    }
+
+    #carrusel-container {
+        width: 100%;
+        gap: 10px;
+        max-width: 500px; /* Ajustado para 10 cuentos en pantallas pequeñas */
+    }
+
+    #carrusel {
+        width: 500; /* 10 cuentos × (120px + 15px gap) */
+    }
+
+    .cuento {
+        width: 120px;
+    }
+
+    .cuento img {
+        width: 100px;
+        height: 100px;
+    }
+
+    #prevBtn, #nextBtn {
+        padding: 8px;
+        font-size: 16px;
+        width: 35px;
+        height: 35px;
+        left: 10px;
+        background: rgba(255, 255, 255, 0.4);
+    }
+
+    #nextBtn {
+        right: 10px;
+        left: auto;
+    }
+
+    footer {
+        padding: 15px 0;
+        flex-direction: column; /* En móviles, logo arriba, texto abajo */
+        gap: 10px; /* Espacio entre logo y texto */
+    }
+
+    #footer-logo {
+        width: 120px; /* Imagen más pequeña en móviles */
+        margin-left: 10px; /* Menor margen en móviles */
+        align-self: flex-start; /* Asegura alineación izquierda */
+        filter: grayscale(100%) brightness(200%); /* Mantiene el efecto blanco */
+    }
+
+    #footer-contenedor {
+        font-size: 0.8em;
+    }
+}

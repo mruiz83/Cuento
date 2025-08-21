@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cegua</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="../la_cegua/videos/video.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carreta Nagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Cegua</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/cegua1.png" alt="Ilustración de cegua1">
+                <img src="images/hombre.png" alt="Ilustración de hombre">
+                <img src="images/cegua.png" alt="Ilustración de cegua">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">Según la leyenda, la Cegua es un ser monstruoso que se aparece de noche por caminos solitarios a los hombres mujeriegos que viajan solos, generalmente a caballo, ahora en estos nuevos tiempos, se dice que en automóvil o motocicletas, bajo la forma de una hermosa muchacha.
+            Es descrita como una joven muy linda, blanca, de rostro ovalado, ojos negros y grandes, largo pelo rizado de color negro y boca preciosa, con labios rojos como sangre, con una voz divina que arrulla como canto de sirena, y de cuerpo con curvas pronunciadas, esbelto y tentador.</p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>La Cegua, apariencia e intenciones.</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/cegua.png" alt="Ilustración de cegua">
+                <img src="images/encuentro.png" alt="Ilustración de encuentro">
+                <img src="images/paseo.png" alt="Ilustración de paseo">
+                <img src="images/cegua2.png" alt="Ilustración de cegua2">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">Va vestida de negro completo o de blanco y en algunas ocasiones, con un vaporoso vestido de color rosado, además, podría llevar puesto sobre el rostro un delicado velo.
+            Al verla, ella convencería al varón de que la suba a su caballo, y el hombre, al voltear la cabeza para contemplar lascivamente a la joven, se encuentra con que realmente ha subido a su caballo a un espectro que, donde tenía cabeza de mujer, ahora presenta una calavera de caballo cubierta con carne podrida, ojos fulgurantes, un hocico cavernoso repleto de enormes dientes averiados y un aliento hediondo y putrefacto.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <div id="scene3" class="scene">
+        <h2>Las víctimas de la Cegua</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/ataque.png" alt="Ilustración de ataque">
+                <img src="images/caballo.png" alt="Ilustración de caballo">
+                <img src="images/perdido.png" alt="Ilustración de perdido">
+                <img src="images/cegua2.png" alt="Ilustración de cegua2">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">El monstruo entonces, se aferra fuertemente al jinete. El caballo, que parece darse cuenta de lo que lleva encima, echa a correr en galope salvaje sin que nadie pueda contenerlo.
+            Se afirma que aquellos que al montar a la doncella han tenido malas intenciones, mueren de inmediato, y se les encuentra tendidos con los ojos abiertos y saltados; los otros quedan inútiles para toda la vida.</p>
+            <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Negra Camila</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/noche.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carreta Nagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Negra Camila</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/señora2.png" alt="Ilustración de señora2">
+                <img src="images/señora.png" alt="Ilustración de señora">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">La Negra Camila, era una señora originaria de la ciudad de León, su piel era de color morena oscura, vestía de negro hasta el ojo del pie (a ciencia cierta no se sabe por qué, pero lo más cercano que se ha podido llegar, es que fue debido a que enviudó muy joven; y al poco tiempo enloqueció) y usaba un delantal en la cintura.</p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2>La Negra Camila / Aspecto</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/olla.png" alt="Ilustración de olla">
+                <img src="images/señora2.png" alt="Ilustración de señora2">
+                <img src="images/caminando.png" alt="Ilustración de caminando">
+                <img src="images/murmuros.png" alt="Ilustración de murmuros">
+                <img src="images/mona.png" alt="Ilustración de mona">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">En un rincón de su casa mantenía -un «NAGUAL» (que consiste en una -hoya, con un garrobo en su interior o podría ser cualquier otro animal).
+
+            Cuando salía a la calle, llevaba consigo el nagual envuelto en un motete de trapos, que para ella era un amuleto de buena suerte; y siempre que andaba en la calle tatareaba una melodía, parecida a la del son del toro.
+
+            Muchos vecinos de ella aseguran que se transformaba en MONA, para enterarse de lo que ocurría y lo que pudiera afectar a ella.
+            
+            Se dice que esa era probablemente la causa de su amuleto, pero también se dice que podía convertirse en chancha o chompipa.</p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Novia de Tola</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="videos/mar.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Audio de fondo -->
+<audio id="background-audio" autoplay loop>
+    <source src="audios/ambiente.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio> 
+
+    <div class="menu-container">
+        <button id="menu-toggle" aria-label="Abrir menú de cuentos"><span>☰</span> <span class="menu-text">Cuentos</span></button>
+        <div id="menu-dropdown" class="menu-dropdown">
+            <a href="../la_mocuana/index.html">La Mocuana</a>
+            <a href="../chico_largo/index.html">Chico Largo</a>
+            <a href="../la_cegua/index.html">La Cegua</a>
+            <a href="../la_llorona/index.html">La Llorona</a>
+            <a href="../la_taconuda/index.html">La Taconuda</a>
+            <a href="../la_negra_camila/index.html">La Negra Camila</a>
+            <a href="../el_cadejo/index.html">El Cadejo</a>
+            <a href="../la_carreta/index.html">La Carretanagua</a>
+            <a href="../la_novia/index.html">La Novia de Tola</a>
+        </div>
+        <button id="home-button" aria-label="Volver al Cuenta Cuentos">🏠 Volver al Cuenta Cuentos</button>
+        <select id="voiceSelect" aria-label="Seleccionar voz de narración">
+            <!-- Las opciones se llenan dinámicamente con JS -->
+        </select>
+    </div>
+
+    <div id="scene1" class="scene active">
+        <h2>La Novia de Tola</h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/pueblo.png" alt="Ilustración de pueblo">
+                <img src="images/hilaria.png" alt="Ilustración de hilaria">
+                <img src="images/salvador.png" alt="Ilustración de salvador">
+                <img src="images/amor.png" alt="Ilustración de amor">
+                <img src="images/novia.png" alt="Ilustración de novia">
+                <img src="images/iglesia.png" alt="Ilustración de iglesia">
+                <img src="images/esperando.png" alt="Ilustración de esperando">
+                <img src="images/campanas.png" alt="Ilustración de campanas">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text1">En el apacible pueblo de Tola, donde el viento susurraba secretos entre los árboles de mango y el sol pintaba de oro las tardes, vivía Hilaria Ruiz, una joven de belleza serena y corazón puro. Sus ojos, oscuros como la noche, reflejaban la ilusión de un amor que creía eterno. Salvador Cruz, el hombre que había prometido amarla para siempre, era el dueño de sus sueños.
+
+            El día de la boda amaneció radiante, como si el cielo mismo celebrara la unión de Hilaria y Salvador. La iglesia de Tola, con sus paredes blancas y su campanario que se alzaba hacia el cielo, se engalanó con flores y cintas de colores. Hilaria, vestida de blanco inmaculado, aguardaba con el corazón palpitante en el altar, mientras el eco de las campanas anunciaba el inicio de la ceremonia.
+
+            Pero Salvador nunca llegó.
+            </p>
+            <button class="speakButton" data-text="text1">Escuchar</button>
+    </div>
+
+    <div id="scene2" class="scene">
+        <h2></h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/esperando.png" alt="Ilustración de esperando">
+                <img src="images/murmuros.png" alt="Ilustración de murmuros">
+                <img src="images/triste.png" alt="Ilustración de triste">
+                <img src="images/desconsolada.png" alt="Ilustración de desconsolada">
+                <img src="images/triste2.png" alt="Ilustración de triste2">
+                <img src="images/esperanza.png" alt="Ilustración de esperanza">
+                <img src="images/ayudar.png" alt="Ilustración de ayudar">
+                <img src="images/alimentar.png" alt="Ilustración de alimentar">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text2">La espera se hizo eterna, y la sonrisa de Hilaria se fue apagando lentamente, como una vela que se consume en la oscuridad. Los murmullos de los invitados se convirtieron en un murmullo ensordecedor, y la vergüenza tiñó de rojo sus mejillas. Salvador, el hombre que había jurado amarla, la había abandonado, huyendo con otra mujer que vivía en las afueras del pueblo.
+
+            La humillación pública fue un golpe devastador para Hilaria. Su corazón, hecho pedazos, se convirtió en un eco de dolor que resonó en todo el pueblo. La Novia de Tola, la llamaron desde entonces, un recordatorio constante de su desdicha.
+            A pesar de la tristeza, Hilaria encontró la fuerza para seguir adelante. Dedicó su vida a ayudar a los demás, convirtiéndose en un símbolo de resiliencia y esperanza para los habitantes de Tola. Su historia, aunque marcada por el dolor, se transformó en una leyenda que hablaba del poder del amor propio y la capacidad de superar la adversidad.
+            </p>
+            <button class="speakButton" data-text="text2">Escuchar</button>
+    </div>
+
+    <div id="scene3" class="scene">
+        <h2></h2>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="images/estatua.png" alt="Ilustración de estatua">
+                <img src="images/escultura.jpg" alt="Ilustración de escultura">
+            </div>
+            <button class="carousel-prev">⬅</button>
+            <button class="carousel-next">➡</button>
+        </div>
+        <p id="text3">En el parque central de Tola, una estatua de Hilaria Ruiz se alza como un homenaje a su memoria. Su figura, vestida de novia, mira hacia el horizonte, recordando a todos que el amor verdadero no reside en la promesa de otro, sino en la fortaleza del corazón propio.</p>
+            <button class="speakButton" data-text="text3">Escuchar</button>
+    </div>
+
+
+    <!-- Más escenas aquí según tu contenido -->
+    <div class="nav-buttons"></div>
+    <button id="prevButton">⬅</button>
+    <button id="nextButton">➡</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
